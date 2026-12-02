@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090711">
+<title>VEXORA | Digital Creative Studio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{--bg:#090711;--panel:#131020;--panel2:#1a1529;--purple:#9b5cff;--pink:#d16bff;--muted:#a9a0bb;--white:#f8f5ff;--line:rgba(184,139,255,.17)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(104,48,171,.2),transparent 36%),var(--bg);color:var(--white);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}.container{width:min(1120px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(9,7,17,.83);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-size:25px;font-weight:900;letter-spacing:2px;color:#c59aff;text-shadow:0 0 22px #8e45ff66}.brand small{display:block;font-size:9px;letter-spacing:3px;color:#b9afca;font-weight:500;line-height:1}.navlinks{display:flex;gap:25px;color:#d4cce1;font-size:13px}.navlinks a:hover{color:#c99aff}.menu-btn{width:42px;height:42px;border:1px solid var(--line);border-radius:13px;background:#171125;color:white;font-size:22px}.hero{padding:90px 0 75px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;min-height:570px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#d0adff;background:#9c5cff16;border:1px solid #a56cff44;padding:6px 13px;border-radius:99px;font-size:12px}.dot{width:7px;height:7px;background:#b987ff;border-radius:50%;box-shadow:0 0 12px #b987ff}.hero h1{font-size:clamp(43px,7vw,76px);line-height:1.16;margin:22px 0 15px;letter-spacing:1px}.hero h1 span{background:linear-gradient(90deg,#e1c4ff,#9854ff,#db9cff);background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:520px;font-size:15px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.btn{border:0;border-radius:13px;padding:12px 20px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.25s}.btn-primary{background:linear-gradient(110deg,#8845e8,#bb68ff);color:white;box-shadow:0 8px 30px #9a4fff35}.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 35px #9a4fff55}.btn-ghost{background:#ffffff08;border:1px solid var(--line);color:#eee5ff}.hero-art{position:relative;min-height:350px;display:grid;place-items:center;border-radius:26px;overflow:hidden;transition:.3s}.hero-art.has-cover{background-size:cover;background-position:center;border:1px solid #b987ff66;box-shadow:0 18px 55px #0008,0 0 35px #974bff30}.hero-art.has-cover:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#09071155,#09071122 45%,#09071188)}.hero-art.has-cover>*{display:none}.orb{width:min(340px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0c2ff,#9d55f5 22%,#3b176a 55%,#10091c 73%);box-shadow:0 0 65px #974bff55, inset -20px -25px 55px #090711aa;position:relative;display:grid;place-items:center;transform:rotate(-12deg)}.orb:before,.orb:after{content:"";position:absolute;inset:-22px;border:1px solid #b77bff55;border-radius:50%;transform:rotateX(68deg) rotateZ(-25deg)}.orb:after{inset:-42px;transform:rotateX(68deg) rotateZ(35deg);border-color:#b77bff30}.orb strong{font-size:64px;letter-spacing:5px;text-shadow:0 0 25px #fff8;transform:rotate(12deg)}.float-tag{position:absolute;background:#171126dd;border:1px solid var(--line);padding:10px 15px;border-radius:13px;font-size:12px;box-shadow:0 10px 30px #0005}.tag-one{top:12%;right:2%}.tag-two{bottom:14%;left:0}.section{padding:65px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}.section-head h2{font-size:30px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}.services{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.service{background:linear-gradient(145deg,#191329,#100d19);border:1px solid var(--line);border-radius:18px;padding:22px 15px;min-height:145px;transition:.25s}.service-link{cursor:pointer}.service-link:focus{outline:2px solid #b987ff;outline-offset:3px}.service:hover{transform:translateY(-5px);border-color:#a86bff88;box-shadow:0 12px 35px #7f39d51a}.service .ico{font-size:27px}.service h3{font-size:14px;margin:9px 0 2px}.service p{font-size:11px;color:var(--muted);margin:0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter{border:1px solid var(--line);background:#151020;color:#d9cfe9;border-radius:99px;padding:7px 15px;font-size:12px}.filter.active,.filter:hover{background:#8c4de5;color:white;border-color:#a96aff}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.project{background:#151020;border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.25s}.project:hover{transform:translateY(-4px);border-color:#a86bff88}.project-img{height:190px;background:linear-gradient(135deg,#2c1748,#100b1b);display:grid;place-items:center;overflow:hidden}.project-img img{width:100%;height:100%;object-fit:cover}.placeholder{font-size:42px;color:#c69aff;text-shadow:0 0 25px #a65cff}.project-info{padding:14px 16px}.project-info h3{font-size:15px;margin:0}.project-info span{font-size:11px;color:#bda4dc}.project-actions{display:flex;gap:8px;margin-top:12px}.project-actions a{font-size:11px;padding:6px 11px;border-radius:9px;background:#9b5cff20;color:#d9c2ff}.empty{grid-column:1/-1;text-align:center;padding:35px;color:var(--muted);border:1px dashed var(--line);border-radius:16px}.about{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.about-card{background:linear-gradient(145deg,#1b142b,#100c19);border:1px solid var(--line);border-radius:22px;padding:28px}.about-card h2{margin-top:0}.about-card p{color:var(--muted);font-size:14px}.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{padding:18px;border:1px solid var(--line);border-radius:15px;background:#ffffff05}.stat b{font-size:23px;color:#c99bff;display:block}.stat span{font-size:11px;color:var(--muted)}.contact{background:linear-gradient(130deg,#24143d,#120d1e);border:1px solid #a56cff38;border-radius:24px;padding:35px;text-align:center}.contact h2{font-size:28px;margin:0}.contact p{color:var(--muted);font-size:13px}.contact .actions{justify-content:center}.whatsapp{background:#168b57;color:white}.telegram{background:#1688c9;color:white}footer{border-top:1px solid var(--line);padding:25px 0;color:#91869f;font-size:11px;text-align:center;margin-top:60px}.modal-back{position:fixed;inset:0;background:#05030bd9;z-index:50;display:none;align-items:center;justify-content:center;padding:16px}.modal-back.show{display:flex}.modal{width:min(560px,100%);max-height:90vh;overflow:auto;background:#171225;border:1px solid #a56cff55;border-radius:20px;padding:22px;box-shadow:0 20px 70px #0009}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{background:#ffffff10;color:white;border:1px solid var(--line);border-radius:10px;width:35px;height:35px;font-size:19px}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:12px;color:#d7c8eb}.field input,.field select,.field textarea{width:100%;background:#0d0a15;border:1px solid var(--line);border-radius:10px;padding:11px;color:white;outline:none}.field textarea{min-height:80px;resize:vertical}.admin-list{display:grid;gap:9px;margin-top:15px}.admin-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px;background:#0e0b17;border:1px solid var(--line);border-radius:10px;font-size:12px}.danger{background:#6e2339;color:#fff;border:0;border-radius:8px;padding:6px 10px;font-size:11px}.notice{font-size:11px;color:#aa9dbd;background:#ffffff08;border-radius:10px;padding:10px;margin-top:12px}.hidden{display:none!important}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center;padding:60px 0 35px;gap:10px}.hero p{margin:auto}.actions{justify-content:center}.hero-art{min-height:300px}.services{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.navlinks{display:none}.section{padding:48px 0}.section-head h2{font-size:25px}}
+@media(max-width:480px){.projects{grid-template-columns:1fr}.project-img{height:210px}.hero h1{font-size:48px}.orb strong{font-size:51px}.contact{padding:25px 16px}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="container nav">
+  <a class="brand" href="#">VEXORA<small>DIGITAL CREATIVE STUDIO</small></a>
+  <nav class="navlinks"><a href="#services">خدمات</a><a href="#portfolio">نمونه‌کارها</a><a href="#about">درباره ما</a><a href="#contact">ارتباط</a></nav>
+  <button class="menu-btn" id="menuBtn" aria-label="منو">⋮</button>
+</div></header>
+<main>
+<section class="container hero">
+ <div>
+  <span class="eyebrow"><i class="dot"></i> استودیوی خلاقیت دیجیتال</span>
+  <h1>ایده‌هات رو<br><span>متفاوت بساز.</span></h1>
+  <p>از طراحی لوگو و کاور تا لوگوموشن و طراحی سایت؛ اینجا خلاقیت به یک هویت بصری حرفه‌ای تبدیل می‌شه.</p>
+  <div class="actions"><a class="btn btn-primary" href="#portfolio">دیدن نمونه‌کارها ↙</a><a class="btn btn-ghost" href="#contact">ثبت سفارش</a></div>
+ </div>
+ <div class="hero-art"><div class="orb"><strong>VX</strong></div><div class="float-tag tag-one">✦ طراحی خلاقانه</div><div class="float-tag tag-two">DIGITAL • DESIGN • MOTION</div></div>
+</section>
+<section class="container section" id="services">
+ <div class="section-head"><div><h2>خدمات ما</h2><p>برای دیده‌شدن، متفاوت طراحی کن.</p></div></div>
+ <div class="services">
+  <article class="service service-link" data-service-cat="کاور و تامبنیل" role="button" tabindex="0"><div class="ico">🎮</div><h3>کاور و تامبنیل</h3><p>گیمینگ، یوتیوب و ویدیو</p></article>
+  <article class="service service-link" data-service-cat="لوگو" role="button" tabindex="0"><div class="ico">✦</div><h3>طراحی لوگو</h3><p>هویت بصری اختصاصی</p></article>
+  <article class="service service-link" data-service-cat="لوگوموشن" role="button" tabindex="0"><div class="ico">🎬</div><h3>لوگوموشن</h3><p>انیمیشن و معرفی برند</p></article>
+  <article class="service service-link" data-service-cat="پست اینستاگرام" role="button" tabindex="0"><div class="ico">▣</div><h3>کاور و پست</h3><p>پست و استوری اینستاگرام</p></article>
+  <article class="service service-link" data-service-cat="طراحی سایت" role="button" tabindex="0"><div class="ico">⌘</div><h3>طراحی سایت</h3><p>سایت مدرن و واکنش‌گرا</p></article>
+ </div>
+</section>
+<section class="container section" id="portfolio">
+ <div class="section-head"><div><h2>نمونه‌کارها</h2><p>منتخبی از پروژه‌های VEXORA</p></div></div>
+ <div class="filters" id="filters">
+  <button class="filter active" data-cat="همه">همه</button>
+  <button class="filter" data-cat="کاور و تامبنیل">کاور و تامبنیل</button>
+  <button class="filter" data-cat="لوگو">لوگو</button>
+  <button class="filter" data-cat="لوگوموشن">لوگوموشن</button>
+  <button class="filter" data-cat="پست اینستاگرام">پست اینستاگرام</button>
+  <button class="filter" data-cat="طراحی سایت">طراحی سایت</button>
+ </div>
+ <div class="projects" id="projectGrid"><div class="empty">هنوز نمونه‌کاری اضافه نشده؛ از پنل مدیریت اولین کارت رو بساز.</div></div>
+</section>
+<section class="container section" id="about">
+ <div class="about">
+  <div class="about-card"><h2>درباره VEXORA</h2><p>VEXORA یک استودیوی خلاق دیجیتال برای ساخت تجربه‌های بصری خاصه. هدف ما ارائه طراحی‌هایی تمیز، چشم‌گیر و متناسب با هویت هر پروژه است.</p><a class="btn btn-ghost" href="#contact">شروع همکاری</a></div>
+  <div class="stat-grid"><div class="stat"><b>01</b><span>خلاقیت در طراحی</span></div><div class="stat"><b>02</b><span>توجه به جزئیات</span></div><div class="stat"><b>03</b><span>ارتباط مستقیم</span></div><div class="stat"><b>04</b><span>ارائه اختصاصی</span></div></div>
+ </div>
+</section>
+<section class="container section" id="contact">
+ <div class="contact"><h2>پروژه بعدی تو چیه؟</h2><p>برای ثبت سفارش یا دریافت مشاوره، از طریق پیام‌رسان دلخواهت ارتباط بگیر.</p>
+  <div class="actions"><a class="btn telegram" href="https://t.me/Popppppj0" target="_blank" rel="noopener">➤ سفارش در تلگرام</a><a class="btn whatsapp" href="https://wa.me/989027329473" target="_blank" rel="noopener">◉ سفارش در واتساپ</a></div>
+ </div>
+</section>
+</main>
+<footer><div class="container">© VEXORA DIGITAL CREATIVE STUDIO — تمام حقوق محفوظ است.</div></footer>
+
+<div class="modal-back" id="loginModal"><div class="modal">
+ <div class="modal-head"><h3>ورود به مدیریت</h3><button class="close" data-close="loginModal">×</button></div>
+ <p style="color:#aaa0b9;font-size:12px">برای مدیریت نمونه‌کارها رمز را وارد کن.</p>
+ <div class="field"><label>رمز مدیریت</label><input id="adminPass" type="password" placeholder="رمز را وارد کن"></div>
+ <button class="btn btn-primary" id="loginBtn" style="width:100%">ورود به پنل</button>
+ <div class="notice">: <b dir="ltr"></b> —رمز.</div>
+</div></div>
+<div class="modal-back" id="adminModal"><div class="modal">
+ <div class="modal-head"><h3>پنل مدیریت VEXORA</h3><button class="close" data-close="adminModal">×</button></div>
+ <div class="admin-section" style="border:1px solid #a56cff44;background:#100c19;border-radius:15px;padding:14px;margin:15px 0 20px">
+  <h4 style="margin:0 0 8px;color:#d9c2ff">✦ مدیریت کاور و صفحه اصلی</h4>
+  <div class="field"><label>عکس کاور صفحه اصلی</label><input id="coverImage" type="file" accept="image/*"></div>
+  <div class="field"><label>خط اول تیتر سایت</label><input id="heroTitle1" maxlength="45" placeholder="ایده‌هات رو"></div>
+  <div class="field"><label>خط دوم تیتر سایت</label><input id="heroTitle2" maxlength="45" placeholder="متفاوت بساز."></div>
+  <div class="field"><label>متن معرفی صفحه اصلی</label><textarea id="heroSubtitle" maxlength="220" placeholder="متن کوتاه معرفی استودیو..."></textarea></div>
+  <button class="btn btn-primary" type="button" id="saveSiteDesign" style="width:100%">ذخیره تغییرات صفحه اصلی</button>
+  <button class="btn btn-ghost" type="button" id="removeCover" style="width:100%;margin-top:8px">حذف عکس کاور</button>
+  <div class="notice">عکس کاور و متن‌ها در همین مرورگر ذخیره می‌شوند. برای نمایش روی همه دستگاه‌ها باید بعداً به ذخیره‌سازی آنلاین وصل شود.</div>
+ </div>
+ <form id="projectForm">
+  <div class="field"><label>عنوان نمونه‌کار</label><input id="pTitle" required maxlength="70" placeholder="مثلاً لوگوی برند X"></div>
+  <div class="field"><label>دسته‌بندی</label><select id="pCategory"><option>کاور و تامبنیل</option><option>لوگو</option><option>لوگوموشن</option><option>پست اینستاگرام</option><option>طراحی سایت</option></select></div>
+  <div class="field"><label>تصویر نمونه‌کار</label><input id="pImage" type="file" accept="image/*"></div>
+  <div class="field"><label>توضیحات کوتاه (اختیاری)</label><textarea id="pDesc" maxlength="180" placeholder="توضیح مختصر درباره پروژه"></textarea></div>
+  <button class="btn btn-primary" type="submit" style="width:100%">＋ افزودن نمونه‌کار</button>
+ </form>
+ <div class="notice">نمونه‌کارها در حافظه همین مرورگر ذخیره می‌شوند؛ برای نمایش یکسان روی همه دستگاه‌ها به فضای ذخیره‌سازی آنلاین و بک‌اند نیاز است.</div>
+ <h4>مدیریت نمونه‌کارها</h4><div class="admin-list" id="adminList"></div>
+ <button class="btn btn-ghost" id="logoutBtn" style="width:100%;margin-top:15px">خروج از مدیریت</button>
+</div></div>
+<script>
+const DB_NAME='vexoraPortfolioDB', STORE='projects', SETTINGS='settings';
+let db;
+function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,2);req.onupgradeneeded=()=>{const d=req.result;if(!d.objectStoreNames.contains(STORE))d.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});if(!d.objectStoreNames.contains(SETTINGS))d.createObjectStore(SETTINGS,{keyPath:'key'})};req.onsuccess=()=>{db=req.result;resolve(db)};req.onerror=()=>reject(req.error)})}
+function allProjects(){return new Promise((resolve,reject)=>{const r=db.transaction(STORE).objectStore(STORE).getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+function addProject(item){return new Promise((resolve,reject)=>{const r=db.transaction(STORE,'readwrite').objectStore(STORE).add(item);r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error)})}
+function deleteProject(id){return new Promise((resolve,reject)=>{const r=db.transaction(STORE,'readwrite').objectStore(STORE).delete(Number(id));r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error)})}
+function getSiteSettings(){return new Promise((resolve,reject)=>{const r=db.transaction(SETTINGS).objectStore(SETTINGS).get('home');r.onsuccess=()=>resolve(r.result||{});r.onerror=()=>reject(r.error)})}
+function saveSiteSettings(data){return new Promise((resolve,reject)=>{const r=db.transaction(SETTINGS,'readwrite').objectStore(SETTINGS).put({key:'home',...data});r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error)})}
+const grid=document.getElementById('projectGrid'),adminList=document.getElementById('adminList');
+let projects=[],currentFilter='همه';
+function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+ const shown=projects.filter(p=>currentFilter==='همه'||p.category===currentFilter);
+ grid.innerHTML=shown.length?shown.map(p=>`<article class="project"><div class="project-img">${p.image?`<img src="${p.image}" alt="${safe(p.title)}">`:'<div class="placeholder">V</div>'}</div><div class="project-info"><h3>${safe(p.title)}</h3><span>${safe(p.category)}</span>${p.desc?`<p style="font-size:11px;color:#a9a0bb;margin:5px 0">${safe(p.desc)}</p>`:''}<div class="project-actions"><a href="https://t.me/Popppppj0" target="_blank" rel="noopener">سفارش مشابه</a></div></div></article>`).join(''):'<div class="empty">برای این دسته هنوز نمونه‌کاری ثبت نشده است.</div>';
+ adminList.innerHTML=projects.length?projects.map(p=>`<div class="admin-item"><span>${safe(p.title)} — ${safe(p.category)}</span><button class="danger" data-delete="${p.id}">حذف</button></div>`).join(''):'<div class="empty">هنوز نمونه‌کاری وجود ندارد.</div>';
+}
+async function refresh(){projects=await allProjects();render()}
+function applySiteSettings(data){const h=document.querySelector('.hero h1'),p=document.querySelector('.hero p'),art=document.querySelector('.hero-art');if(data.title1||data.title2)h.innerHTML=`${safe(data.title1||'ایده‌هات رو')}<br><span>${safe(data.title2||'متفاوت بساز.')}</span>`;if(data.subtitle)p.textContent=data.subtitle;if(data.cover){art.style.backgroundImage=`url("${data.cover}")`;art.classList.add('has-cover')}else{art.style.backgroundImage='';art.classList.remove('has-cover')}}
+async function loadSiteSettings(){const d=await getSiteSettings();applySiteSettings(d);document.getElementById('heroTitle1').value=d.title1||'ایده‌هات رو';document.getElementById('heroTitle2').value=d.title2||'متفاوت بساز.';document.getElementById('heroSubtitle').value=d.subtitle||document.querySelector('.hero p').textContent}
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;currentFilter=b.dataset.cat;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render()});
+function chooseCategory(category){
+ currentFilter=category;
+ document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x.dataset.cat===category));
+ render();
+ document.getElementById('portfolio').scrollIntoView({behavior:'smooth',block:'start'});
+}
+document.querySelectorAll('[data-service-cat]').forEach(card=>{
+ card.addEventListener('click',()=>chooseCategory(card.dataset.serviceCat));
+ card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();chooseCategory(card.dataset.serviceCat)}});
+});
+
+// مدیریت پنجره‌ها با History؛ دکمه Back موبایل اول پنل را می‌بندد، نه خود سایت را.
+function showModal(id, replace=false){
+ document.querySelectorAll('.modal-back').forEach(m=>m.classList.remove('show'));
+ document.getElementById(id).classList.add('show');
+ const state={...(history.state||{}),vexoraModal:id};
+ if(replace) history.replaceState(state,'',location.href);
+ else history.pushState(state,'',location.href);
+}
+function hideModalDirect(){document.querySelectorAll('.modal-back').forEach(m=>m.classList.remove('show'));}
+function closeModal(){
+ if(history.state&&history.state.vexoraModal) history.back();
+ else hideModalDirect();
+}
+window.addEventListener('popstate',e=>{
+ hideModalDirect();
+ if(e.state&&e.state.vexoraModal){const modal=document.getElementById(e.state.vexoraModal);if(modal)modal.classList.add('show');}
+});
+document.getElementById('menuBtn').onclick=()=>showModal('loginModal');
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeModal);
+document.querySelectorAll('.modal-back').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeModal()}));
+document.getElementById('loginBtn').onclick=()=>{if(document.getElementById('adminPass').value==='112233'){document.getElementById('adminPass').value='';showModal('adminModal',true)}else alert('رمز واردشده درست نیست.')};
+document.getElementById('logoutBtn').onclick=closeModal;
+document.getElementById('saveSiteDesign').onclick=async()=>{try{const file=document.getElementById('coverImage').files[0];let cover; if(file){if(!file.type.startsWith('image/')){alert('لطفاً یک عکس انتخاب کن.');return}if(file.size>5*1024*1024){alert('حجم عکس باید کمتر از ۵ مگابایت باشد.');return}cover=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(file)})}const old=await getSiteSettings();const data={title1:document.getElementById('heroTitle1').value.trim(),title2:document.getElementById('heroTitle2').value.trim(),subtitle:document.getElementById('heroSubtitle').value.trim(),cover:cover!==undefined?cover:(old.cover||'')};await saveSiteSettings(data);applySiteSettings(data);document.getElementById('coverImage').value='';alert('تغییرات صفحه اصلی ذخیره شد.')}catch(e){alert('ذخیره انجام نشد؛ فضای مرورگر را بررسی کن.')}};
+document.getElementById('removeCover').onclick=async()=>{try{const d=await getSiteSettings();d.cover='';await saveSiteSettings(d);applySiteSettings(d);document.getElementById('coverImage').value='';alert('عکس کاور حذف شد.')}catch(e){alert('حذف عکس انجام نشد.')}};
+document.getElementById('projectForm').onsubmit=async e=>{e.preventDefault();const file=document.getElementById('pImage').files[0];let image='';if(file){if(!file.type.startsWith('image/')){alert('لطفاً فایل تصویری انتخاب کن.');return}if(file.size>5*1024*1024){alert('حجم تصویر باید کمتر از ۵ مگابایت باشد.');return}image=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(file)})}
+ try{await addProject({title:document.getElementById('pTitle').value.trim(),category:document.getElementById('pCategory').value,desc:document.getElementById('pDesc').value.trim(),image});e.target.reset();await refresh();alert('نمونه‌کار اضافه شد.')}catch(err){alert('ذخیره انجام نشد؛ فضای ذخیره‌سازی مرورگر را بررسی کن.')}};
+adminList.addEventListener('click',async e=>{const b=e.target.closest('[data-delete]');if(!b)return;if(confirm('این نمونه‌کار حذف شود؟')){await deleteProject(b.dataset.delete);await refresh()}});
+(async()=>{try{await openDB();await refresh();await loadSiteSettings()}catch(e){grid.innerHTML='<div class="empty">مرورگر شما ذخیره‌سازی محلی را پشتیبانی نمی‌کند. لطفاً سایت را در Chrome باز کن.</div>'}})();
+</script>
+</body></html>
